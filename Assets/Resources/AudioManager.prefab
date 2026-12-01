@@ -28,7 +28,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProxyScale: 0
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -44,5 +44,764 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 669e621afefd4817ad203785f89b5b18, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  effects: []
-  music: []
+  effects:
+  - id: 0
+    eventRef:
+      Guid:
+        Data1: -1610373989
+        Data2: 1337471385
+        Data3: 1417376955
+        Data4: 342573149
+      Path: event:/ui_ClickPositive
+  - id: 1
+    eventRef:
+      Guid:
+        Data1: 590624670
+        Data2: 1200525764
+        Data3: 1084255140
+        Data4: -1198494706
+      Path: event:/ui_ClickNegative
+  - id: 2
+    eventRef:
+      Guid:
+        Data1: 395672329
+        Data2: 1157357869
+        Data3: -2061286258
+        Data4: 1564674799
+      Path: event:/map_BombPlaced
+  - id: 3
+    eventRef:
+      Guid:
+        Data1: -2026309366
+        Data2: 1303113385
+        Data3: -1878073983
+        Data4: 1205222982
+      Path: event:/map_BombBlew
+  - id: 4
+    eventRef:
+      Guid:
+        Data1: 2049364227
+        Data2: 1165659504
+        Data3: -94613600
+        Data4: 33123531
+      Path: event:/buff_Boot
+  - id: 5
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 6
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 7
+    eventRef:
+      Guid:
+        Data1: -1031879355
+        Data2: 1304031316
+        Data3: 193623183
+        Data4: -2146326798
+      Path: event:/buff_ShieldBroken
+  - id: 8
+    eventRef:
+      Guid:
+        Data1: -1381469322
+        Data2: 1255279327
+        Data3: 1101339532
+        Data4: -358401106
+      Path: event:/buff_Swirl
+  - id: 9
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 10
+    eventRef:
+      Guid:
+        Data1: 1689509026
+        Data2: 1257870096
+        Data3: -1964250996
+        Data4: -1988444850
+      Path: event:/ui_PlayClick
+  - id: 11
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 12
+    eventRef:
+      Guid:
+        Data1: 883843310
+        Data2: 1278025271
+        Data3: 117227936
+        Data4: 2053079211
+      Path: event:/ui_Victory
+  - id: 13
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 14
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 15
+    eventRef:
+      Guid:
+        Data1: 857564663
+        Data2: 1270782121
+        Data3: 1699205271
+        Data4: 6002373
+      Path: event:/buff_Nuke
+  - id: 16
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 17
+    eventRef:
+      Guid:
+        Data1: 1468218834
+        Data2: 1089508897
+        Data3: -815287926
+        Data4: -1991822943
+      Path: event:/map_Chaos
+  - id: 18
+    eventRef:
+      Guid:
+        Data1: 1776423549
+        Data2: 1251832278
+        Data3: -1656207681
+        Data4: 115897852
+      Path: event:/ui_CoinWithKill
+  - id: 19
+    eventRef:
+      Guid:
+        Data1: 1675662093
+        Data2: 1342116956
+        Data3: 966841733
+        Data4: 1495919649
+      Path: event:/shop_Buy
+  - id: 20
+    eventRef:
+      Guid:
+        Data1: -785394366
+        Data2: 1092821280
+        Data3: -1861119091
+        Data4: -1319956934
+      Path: event:/shop_Denied
+  - id: 21
+    eventRef:
+      Guid:
+        Data1: 1138078850
+        Data2: 1202836891
+        Data3: 1884107183
+        Data4: -1835043922
+      Path: event:/shop_Chest_Shake
+  - id: 22
+    eventRef:
+      Guid:
+        Data1: -556768823
+        Data2: 1170711796
+        Data3: -2079007063
+        Data4: 1281207090
+      Path: event:/ui_ChestOpen
+  - id: 23
+    eventRef:
+      Guid:
+        Data1: -724418365
+        Data2: 1337838697
+        Data3: 286943618
+        Data4: 681468277
+      Path: event:/shop_Chest_Common
+  - id: 24
+    eventRef:
+      Guid:
+        Data1: 1045406266
+        Data2: 1185822216
+        Data3: 1455395235
+        Data4: -764189904
+      Path: event:/shop_Chest_Rare
+  - id: 25
+    eventRef:
+      Guid:
+        Data1: -453320335
+        Data2: 1115220078
+        Data3: 1611263108
+        Data4: 197039227
+      Path: event:/shop_Chest_Epic
+  - id: 26
+    eventRef:
+      Guid:
+        Data1: -1735690550
+        Data2: 1086000038
+        Data3: -1431409236
+        Data4: -1312287662
+      Path: event:/shop_Chest_Legendary
+  - id: 27
+    eventRef:
+      Guid:
+        Data1: 1456696713
+        Data2: 1124982816
+        Data3: 505754270
+        Data4: -1100740122
+      Path: event:/shop_Chroma_Equip
+  - id: 28
+    eventRef:
+      Guid:
+        Data1: 2062457346
+        Data2: 1186507673
+        Data3: -1826450771
+        Data4: 1573413216
+      Path: event:/ui_GameOver
+  - id: 29
+    eventRef:
+      Guid:
+        Data1: 883843310
+        Data2: 1278025271
+        Data3: 117227936
+        Data4: 2053079211
+      Path: event:/ui_Victory
+  - id: 30
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 31
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 32
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 33
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 34
+    eventRef:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - id: 35
+    eventRef:
+      Guid:
+        Data1: 1776423549
+        Data2: 1251832278
+        Data3: -1656207681
+        Data4: 115897852
+      Path: event:/ui_CoinWithKill
+  - id: 36
+    eventRef:
+      Guid:
+        Data1: 1776423549
+        Data2: 1251832278
+        Data3: -1656207681
+        Data4: 115897852
+      Path: event:/ui_CoinWithKill
+  - id: 37
+    eventRef:
+      Guid:
+        Data1: 1306255900
+        Data2: 1160958069
+        Data3: -1414739266
+        Data4: 1624215580
+      Path: event:/ui_Angry
+  - id: 38
+    eventRef:
+      Guid:
+        Data1: 1848249103
+        Data2: 1118476743
+        Data3: 1703160462
+        Data4: 1840909691
+      Path: event:/ui_Funny
+  - id: 39
+    eventRef:
+      Guid:
+        Data1: -1649328161
+        Data2: 1304325625
+        Data3: 1641839772
+        Data4: -581893794
+      Path: event:/ui_Sad
+  - id: 40
+    eventRef:
+      Guid:
+        Data1: 2137607121
+        Data2: 1269598806
+        Data3: -1610410588
+        Data4: -1952741941
+      Path: event:/ui_Like
+  - id: 41
+    eventRef:
+      Guid:
+        Data1: -389752723
+        Data2: 1156783767
+        Data3: 325393811
+        Data4: -1082094850
+      Path: event:/map_CookieCrash
+  - id: 42
+    eventRef:
+      Guid:
+        Data1: -504187818
+        Data2: 1181356719
+        Data3: -164918637
+        Data4: -2122658403
+      Path: event:/map_HoneyCrash
+  - id: 43
+    eventRef:
+      Guid:
+        Data1: -852265718
+        Data2: 1223834628
+        Data3: -357252717
+        Data4: -1513847957
+      Path: event:/map_SodaCrash
+  - id: 44
+    eventRef:
+      Guid:
+        Data1: -1186587962
+        Data2: 1284933233
+        Data3: -960919883
+        Data4: -946130166
+      Path: event:/map_BuffSpawned
+  - id: 45
+    eventRef:
+      Guid:
+        Data1: 468105616
+        Data2: 1243496422
+        Data3: 868399266
+        Data4: 355392127
+      Path: event:/map_FountainSplash
+  - id: 46
+    eventRef:
+      Guid:
+        Data1: -1130056639
+        Data2: 1147809511
+        Data3: -2058729319
+        Data4: -537811169
+      Path: event:/ui_ZoomIn
+  - id: 47
+    eventRef:
+      Guid:
+        Data1: -2076063992
+        Data2: 1168001811
+        Data3: 464772765
+        Data4: 69571853
+      Path: event:/ui_ZoomOut
+  - id: 48
+    eventRef:
+      Guid:
+        Data1: 1776423549
+        Data2: 1251832278
+        Data3: -1656207681
+        Data4: 115897852
+      Path: event:/ui_CoinWithKill
+  - id: 49
+    eventRef:
+      Guid:
+        Data1: 1689509026
+        Data2: 1257870096
+        Data3: -1964250996
+        Data4: -1988444850
+      Path: event:/ui_PlayClick
+  - id: 50
+    eventRef:
+      Guid:
+        Data1: -1610373989
+        Data2: 1337471385
+        Data3: 1417376955
+        Data4: 342573149
+      Path: event:/ui_ClickPositive
+  - id: 51
+    eventRef:
+      Guid:
+        Data1: 590624670
+        Data2: 1200525764
+        Data3: 1084255140
+        Data4: -1198494706
+      Path: event:/ui_ClickNegative
+  - id: 52
+    eventRef:
+      Guid:
+        Data1: -2075322616
+        Data2: 1137493898
+        Data3: 1143368095
+        Data4: 786118313
+      Path: event:/map_FountainIdle
+  music:
+  - track: 1
+    eventRef:
+      Guid:
+        Data1: 858394855
+        Data2: 1218276321
+        Data3: -843365716
+        Data4: 1479265790
+      Path: event:/amb_MenuMusic
+  - track: 2
+    eventRef:
+      Guid:
+        Data1: -1067050753
+        Data2: 1335038685
+        Data3: 2039329954
+        Data4: 1309771097
+      Path: event:/amb_GameplayMusic
+  pickups:
+  - item: {fileID: 11400000, guid: a541e7605dc04293bea49bfb33988385, type: 2}
+    collect:
+      Guid:
+        Data1: 2043301635
+        Data2: 1218906341
+        Data3: 1154656646
+        Data4: -356484364
+      Path: event:/buff_ExtraBomb
+    use:
+      Guid:
+        Data1: 395672329
+        Data2: 1157357869
+        Data3: -2061286258
+        Data4: 1564674799
+      Path: event:/map_BombPlaced
+  - item: {fileID: 11400000, guid: 1163d5610b474632bef1cc9f4a2b51a4, type: 2}
+    collect:
+      Guid:
+        Data1: 64669013
+        Data2: 1311291220
+        Data3: 179066814
+        Data4: -115894643
+      Path: event:/buff_BiggerBlast
+    use:
+      Guid:
+        Data1: -722924948
+        Data2: 1076583922
+        Data3: -1103477076
+        Data4: 739092206
+      Path: event:/buff_BiggerBlastPlaced
+  - item: {fileID: 11400000, guid: f191f6fcd4544fde9b67ef342e0a1b28, type: 2}
+    collect:
+      Guid:
+        Data1: 961983680
+        Data2: 1198597430
+        Data3: 1125300390
+        Data4: 5670667
+      Path: event:/buff_Speed
+    use:
+      Guid:
+        Data1: 961983680
+        Data2: 1198597430
+        Data3: 1125300390
+        Data4: 5670667
+      Path: event:/buff_Speed
+  - item: {fileID: 11400000, guid: 9b6430374e87491fb2c4268c7d45313c, type: 2}
+    collect:
+      Guid:
+        Data1: -913645574
+        Data2: 1178499056
+        Data3: 1287161272
+        Data4: 1236906705
+      Path: event:/buff_Hammer
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 68fdcfb808b145e281b2c1d3f3a34801, type: 2}
+    collect:
+      Guid:
+        Data1: 1580217141
+        Data2: 1181007633
+        Data3: -2109705305
+        Data4: 1684194429
+      Path: event:/map_Grab
+    use:
+      Guid:
+        Data1: 1751517838
+        Data2: 1233581962
+        Data3: 227860117
+        Data4: -1145467912
+      Path: event:/buff_Rocket
+  - item: {fileID: 11400000, guid: b24a175cc4664b229739490936a1e481, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 73475b44b3e3fb644a787e143e0f4c1f, type: 2}
+    collect:
+      Guid:
+        Data1: 479500570
+        Data2: 1167444726
+        Data3: -570279499
+        Data4: -553989237
+      Path: event:/buff_ShieldGet
+    use:
+      Guid:
+        Data1: 479500570
+        Data2: 1167444726
+        Data3: -570279499
+        Data4: -553989237
+      Path: event:/buff_ShieldGet
+  - item: {fileID: 11400000, guid: b68d8b8ce545d9246a32fb0eeb210236, type: 2}
+    collect:
+      Guid:
+        Data1: -984181968
+        Data2: 1117910148
+        Data3: 686832791
+        Data4: -401272240
+      Path: event:/buff_Star
+    use:
+      Guid:
+        Data1: -984181968
+        Data2: 1117910148
+        Data3: 686832791
+        Data4: -401272240
+      Path: event:/buff_Star
+  - item: {fileID: 11400000, guid: d35409353ea54f540a402ee016e0340a, type: 2}
+    collect:
+      Guid:
+        Data1: 2049364227
+        Data2: 1165659504
+        Data3: -94613600
+        Data4: 33123531
+      Path: event:/buff_Boot
+    use:
+      Guid:
+        Data1: 2049364227
+        Data2: 1165659504
+        Data3: -94613600
+        Data4: 33123531
+      Path: event:/buff_Boot
+  - item: {fileID: 11400000, guid: f82bedb020a97c04abee39f01c81404b, type: 2}
+    collect:
+      Guid:
+        Data1: 64669013
+        Data2: 1311291220
+        Data3: 179066814
+        Data4: -115894643
+      Path: event:/buff_BiggerBlast
+    use:
+      Guid:
+        Data1: -1572231190
+        Data2: 1263894552
+        Data3: -1505242975
+        Data4: -854903011
+      Path: event:/buff_MegaBombPlaced
+  - item: {fileID: 11400000, guid: e2ca6c112df38004fa67ede6b1077a1d, type: 2}
+    collect:
+      Guid:
+        Data1: -1452856032
+        Data2: 1085043056
+        Data3: 706260120
+        Data4: -947296645
+      Path: event:/buff_BombStorm
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: f3289cefbd518e840909debc398493d6, type: 2}
+    collect:
+      Guid:
+        Data1: -16807823
+        Data2: 1237418499
+        Data3: 2061304465
+        Data4: -443003450
+      Path: event:/buff_BoltTurbo
+    use:
+      Guid:
+        Data1: -16807823
+        Data2: 1237418499
+        Data3: 2061304465
+        Data4: -443003450
+      Path: event:/buff_BoltTurbo
+  - item: {fileID: 11400000, guid: 9fd5432966a9035469667a502f7df1f5, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 741106cc6886baa4394e9d65ce3694bf, type: 2}
+    collect:
+      Guid:
+        Data1: -1381469322
+        Data2: 1255279327
+        Data3: 1101339532
+        Data4: -358401106
+      Path: event:/buff_Swirl
+    use:
+      Guid:
+        Data1: -1381469322
+        Data2: 1255279327
+        Data3: 1101339532
+        Data4: -358401106
+      Path: event:/buff_Swirl
+  - item: {fileID: 11400000, guid: fd2c0f8e928667f48aca52594b2be34c, type: 2}
+    collect:
+      Guid:
+        Data1: -506968660
+        Data2: 1232399097
+        Data3: 2135656582
+        Data4: 393585035
+      Path: event:/buff_Dizzy
+    use:
+      Guid:
+        Data1: -506968660
+        Data2: 1232399097
+        Data3: 2135656582
+        Data4: 393585035
+      Path: event:/buff_Dizzy
+  - item: {fileID: 11400000, guid: 0dfe1e3687bd806408ef2f36c8431f97, type: 2}
+    collect:
+      Guid:
+        Data1: 1966457356
+        Data2: 1236018378
+        Data3: 1755488415
+        Data4: 484058857
+      Path: event:/buff_Skull
+    use:
+      Guid:
+        Data1: 1966457356
+        Data2: 1236018378
+        Data3: 1755488415
+        Data4: 484058857
+      Path: event:/buff_Skull
+  - item: {fileID: 11400000, guid: 6ea8a0cddc9ba074a99ad0e03b5ed3d3, type: 2}
+    collect:
+      Guid:
+        Data1: 64669013
+        Data2: 1311291220
+        Data3: 179066814
+        Data4: -115894643
+      Path: event:/buff_BiggerBlast
+    use:
+      Guid:
+        Data1: 857564663
+        Data2: 1270782121
+        Data3: 1699205271
+        Data4: 6002373
+      Path: event:/buff_Nuke
+  - item: {fileID: 11400000, guid: 6281c9d67f5b48be9a8b69bbfe994543, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 9a4d2fe4c791473589e9bcb7288b2c73, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 6f32880f22a540ab83bc89c3a073a901, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  - item: {fileID: 11400000, guid: 15a994d57a864c6bb023d1c5e19b134c, type: 2}
+    collect:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    use:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+  sfxVca: vca:/SFX
+  musicVca: vca:/Music
+  chaosParameter: Chaos
